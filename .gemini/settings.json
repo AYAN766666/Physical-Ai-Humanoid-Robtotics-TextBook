@@ -1,0 +1,21 @@
+
+
+{
+  "mcpServers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {
+        "CONTEXT7_API_KEY": "ctx7sk-3edfdc63-db8a-4d01-952c-5f0e9764e89f"
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
